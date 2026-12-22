@@ -1,9 +1,0 @@
-## **Standard EDA Workflow**
-
-1. **Dataset Overview:** Understand shape, size, columns, data types and statistical summaries.
-2. **Target Analysis:** Examine target distribution and class imbalance.
-3. **Univariate Analysis:** Analyze individual feature distributions, skewness and outliers.
-4. **Bivariate Analysis:** Study relationships between features and between features and target.
-5. **Correlation Analysis:** Identify correlations and potentially redundant features.
-6. **Data Quality Analysis:** Check missing values, duplicates, infinite values and constant features.
-7. **EDA Conclusions:** Summarize findings and identify preprocessing requirements.

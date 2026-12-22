@@ -1,0 +1,6 @@
+For this project we need good understanding of pythong and some of it's libraies like 
+Numpy 
+Pandas
+Matplotlib
+Scikit learn
+Joblib 
